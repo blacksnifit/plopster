@@ -451,16 +451,14 @@ $saXml
       <Feature Id="FeatureVST3"
                Title="VST3 Plugin"
                Description="Installs the VST3 plugin to %CommonProgramFiles%\VST3\ for use in any VST3-compatible DAW."
-               Level="1"
-               AllowAbsent="yes">
+               Level="1">
 $vst3Refs
       </Feature>
 
       <Feature Id="FeatureStandalone"
                Title="Standalone Application"
                Description="Installs the standalone Flopster application and a Desktop shortcut."
-               Level="1"
-               AllowAbsent="yes">
+               Level="1">
 $saRefs
         <ComponentRef Id="comp_DesktopShortcut" />
       </Feature>
@@ -550,16 +548,14 @@ $saXml
       <Feature Id="FeatureVST3"
                Title="VST3 Plugin"
                Description="Installs the VST3 plugin to %CommonProgramFiles%\VST3\ for use in any VST3-compatible DAW."
-               Level="1"
-               AllowAbsent="yes">
+               Level="1">
 $vst3Refs
       </Feature>
 
       <Feature Id="FeatureStandalone"
                Title="Standalone Application"
                Description="Installs the standalone Flopster application and a Desktop shortcut."
-               Level="1"
-               AllowAbsent="yes">
+               Level="1">
 $saRefs
         <ComponentRef Id="comp_DesktopShortcut" />
       </Feature>
