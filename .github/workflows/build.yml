@@ -1,3 +1,4 @@
+yaml
 name: Build Flopster VST3
 
 on:
@@ -18,13 +19,11 @@ jobs:
       - name: Install dependencies and fetch JUCE
         run: npm install
 
-      - name: Build VST3 and package Windows release
-        run: |
-          npm run build
-          npm run dist:win
+      - name: Build VST3
+        run: npm run build
 
-      - name: Upload compiled Flopster ZIP
+      - name: Upload compiled Flopster VST3
         uses: actions/upload-artifact@v4
         with:
           name: Flopster-Windows-VST3
-          path: dist/*.zip
+          path: build-x64/**/Flopster.vst3
