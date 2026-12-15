@@ -1,5 +1,4 @@
-yaml
-name: Build Flopster VST3
+name: Build Flopster VST3 and Standalone
 
 on:
   workflow_dispatch:
@@ -19,11 +18,13 @@ jobs:
       - name: Install dependencies and fetch JUCE
         run: npm install
 
-      - name: Build VST3
+      - name: Build VST3 and Standalone
         run: npm run build
 
-      - name: Upload compiled Flopster VST3
+      - name: Upload compiled Flopster VST3 and Standalone
         uses: actions/upload-artifact@v4
         with:
-          name: Flopster-Windows-VST3
-          path: build-x64/**/Flopster.vst3
+          name: Flopster-Windows-Bundle
+          path: |
+            build-x64/**/Flopster.vst3
+            build-x64/**/Flopster.exe
